@@ -1,0 +1,520 @@
+description,category
+Swiggy Order,Food
+Swiggy dinner order,Food
+Swiggy lunch delivery,Food
+Swiggy food payment,Food
+Swiggy Instamart snacks,Food
+UPI Swiggy Bangalore,Food
+Zomato Delivery,Food
+Zomato dinner,Food
+Zomato restaurant bill,Food
+Zomato cafe delivery,Food
+UPI Zomato food order,Food
+Dominos Pizza,Food
+Dominos online order,Food
+Pizza Hut meal,Food
+Starbucks Coffee,Food
+Starbucks cafe latte,Food
+Cafe Coffee Day,Food
+Cafe Latte,Food
+Blue Tokai coffee,Food
+Third Wave Coffee,Food
+Restaurant dinner,Food
+Restaurant card payment,Food
+Lunch at restaurant,Food
+Office lunch payment,Food
+Dinner with friends,Food
+Breakfast cafe bill,Food
+Food court meal,Food
+Food delivery payment,Food
+Burger King order,Food
+Burger meal payment,Food
+McDonalds meal,Food
+McDonalds breakfast,Food
+KFC chicken order,Food
+KFC restaurant payment,Food
+Subway sandwich,Food
+Subway lunch order,Food
+Tea cafe payment,Food
+Chaayos tea order,Food
+Bakery snacks,Food
+Cake shop purchase,Food
+Grocery food items,Food
+Dining out bill,Food
+Online food delivery,Food
+Cafe latte purchase,Food
+Family dinner restaurant,Food
+Hotel restaurant meal,Food
+Tiffin service payment,Food
+Mess food monthly payment,Food
+Office cafeteria lunch,Food
+Canteen snacks payment,Food
+Ice cream parlour,Food
+Juice shop payment,Food
+Breakfast dosa cafe,Food
+Biryani restaurant order,Food
+Chinese restaurant dinner,Food
+Cafe brunch bill,Food
+Restaurant UPI transfer,Food
+Foodpanda order,Food
+Eatfit meal order,Food
+Box8 meal delivery,Food
+Freshmenu lunch,Food
+Barbeque Nation dinner,Food
+Haldiram snacks,Food
+Sweet shop purchase,Food
+Coffee shop payment,Food
+Uber Ride,Travel
+Uber cab ride,Travel
+Uber airport trip,Travel
+Uber auto payment,Travel
+UPI Uber India,Travel
+Ola Cab,Travel
+Ola ride payment,Travel
+Ola airport cab,Travel
+Ola auto fare,Travel
+Ola money ride,Travel
+IRCTC Ticket,Travel
+IRCTC train booking,Travel
+Train ticket booking,Travel
+Railway reservation,Travel
+Rail ticket payment,Travel
+Metro card recharge,Travel
+Metro train pass,Travel
+Petrol Pump,Travel
+Petrol pump payment,Travel
+Fuel station spend,Travel
+Fuel refill,Travel
+Diesel fuel purchase,Travel
+Cab fare payment,Travel
+Taxi fare,Travel
+Airport taxi,Travel
+Rapido bike taxi,Travel
+Rapido ride payment,Travel
+Bus ticket,Travel
+Bus pass renewal,Travel
+Volvo bus booking,Travel
+Flight Booking,Travel
+Flight ticket booking,Travel
+Airline ticket payment,Travel
+Indigo flight booking,Travel
+Air India ticket,Travel
+Vistara flight payment,Travel
+Parking fee,Travel
+Mall parking charge,Travel
+Airport parking fee,Travel
+Toll plaza payment,Travel
+FASTag toll debit,Travel
+Bike fuel refill,Travel
+Car petrol refill,Travel
+Travel booking,Travel
+Hotel travel booking,Travel
+MakeMyTrip flight,Travel
+Goibibo travel booking,Travel
+Cleartrip ticket,Travel
+Yatra travel payment,Travel
+Local train pass,Travel
+Fuel wallet payment,Travel
+Auto rickshaw fare,Travel
+Rickshaw UPI payment,Travel
+Cab aggregator ride,Travel
+Outstation cab booking,Travel
+Car rental payment,Travel
+Zoomcar booking,Travel
+Toll road charge,Travel
+Highway fuel station,Travel
+Airport bus ticket,Travel
+Metro smart card,Travel
+Travel desk payment,Travel
+Railway platform ticket,Travel
+Amazon Purchase,Shopping
+Amazon order,Shopping
+Amazon marketplace purchase,Shopping
+Amazon electronics,Shopping
+Amazon pantry shopping,Shopping
+Amazon pay purchase,Shopping
+Flipkart Order,Shopping
+Flipkart mobile purchase,Shopping
+Flipkart appliance order,Shopping
+Flipkart shopping payment,Shopping
+Myntra Clothes,Shopping
+Myntra fashion order,Shopping
+Myntra shoes purchase,Shopping
+Myntra apparel payment,Shopping
+Zara Store,Shopping
+Zara clothing store,Shopping
+H and M clothes,Shopping
+Clothing store payment,Shopping
+Department store purchase,Shopping
+Retail store bill,Shopping
+Online shopping payment,Shopping
+Shopping mall purchase,Shopping
+Grocery store purchase,Shopping
+Supermarket bill,Shopping
+Big Bazaar shopping,Shopping
+Dmart store payment,Shopping
+Reliance Digital purchase,Shopping
+Croma electronics purchase,Shopping
+Vijay Sales electronics,Shopping
+Meesho order,Shopping
+Ajio fashion purchase,Shopping
+Nykaa beauty order,Shopping
+Nykaa cosmetics purchase,Shopping
+Pharmacy store purchase,Shopping
+Apollo pharmacy purchase,Shopping
+Bookstore purchase,Shopping
+Home decor shopping,Shopping
+Furniture store payment,Shopping
+IKEA furniture purchase,Shopping
+Purchase at retail outlet,Shopping
+Store card transaction,Shopping
+Lifestyle store payment,Shopping
+Shoppers Stop purchase,Shopping
+Westside store purchase,Shopping
+Pantaloons shopping,Shopping
+Decathlon sports purchase,Shopping
+Sports store purchase,Shopping
+Shoe store payment,Shopping
+Bata shoes purchase,Shopping
+LensKart eyewear purchase,Shopping
+FirstCry baby products,Shopping
+Pepperfry furniture,Shopping
+Hardware store purchase,Shopping
+Stationery store bill,Shopping
+Gift shop purchase,Shopping
+Electronics store payment,Shopping
+Mobile accessories purchase,Shopping
+Home appliance purchase,Shopping
+Mall retail purchase,Shopping
+Fashion store swipe,Shopping
+Online retail payment,Shopping
+Ecommerce purchase,Shopping
+POS store purchase,Shopping
+Netflix Subscription,Entertainment
+Netflix monthly plan,Entertainment
+Netflix renewal payment,Entertainment
+Prime Video subscription,Entertainment
+Amazon Prime renewal,Entertainment
+Movie Tickets,Entertainment
+Movie ticket booking,Entertainment
+Cinema ticket booking,Entertainment
+PVR movie tickets,Entertainment
+INOX cinema booking,Entertainment
+Cinepolis movie booking,Entertainment
+Concert Booking,Entertainment
+Concert ticket,Entertainment
+Music concert pass,Entertainment
+Spotify Premium,Entertainment
+Spotify subscription,Entertainment
+YouTube Premium subscription,Entertainment
+Hotstar subscription,Entertainment
+Disney Hotstar renewal,Entertainment
+Jio Cinema subscription,Entertainment
+BookMyShow tickets,Entertainment
+BookMyShow event booking,Entertainment
+Theatre show booking,Entertainment
+Drama ticket booking,Entertainment
+Gaming subscription,Entertainment
+Steam game purchase,Entertainment
+PlayStation subscription,Entertainment
+Xbox game pass,Entertainment
+Amusement park tickets,Entertainment
+Theme park entry,Entertainment
+Bowling alley payment,Entertainment
+Event ticket booking,Entertainment
+Comedy show ticket,Entertainment
+Live show booking,Entertainment
+OTT subscription payment,Entertainment
+Cinema snacks and tickets,Entertainment
+Weekend movie outing,Entertainment
+Music app subscription,Entertainment
+Entertainment club entry,Entertainment
+Arcade gaming payment,Entertainment
+Escape room booking,Entertainment
+Karaoke night payment,Entertainment
+Standup comedy booking,Entertainment
+Sports match ticket,Entertainment
+Cricket match ticket,Entertainment
+Football match ticket,Entertainment
+Museum entry ticket,Entertainment
+Art gallery ticket,Entertainment
+Zoo entry ticket,Entertainment
+Water park ticket,Entertainment
+Club entry fee,Entertainment
+Pub cover charge,Entertainment
+Online game topup,Entertainment
+Mobile game purchase,Entertainment
+Audible subscription,Entertainment
+Kindle unlimited subscription,Entertainment
+Gaana music subscription,Entertainment
+Wynk music premium,Entertainment
+Apple Music subscription,Entertainment
+Sony Liv subscription,Entertainment
+Zee5 subscription,Entertainment
+Discovery Plus subscription,Entertainment
+Leisure activity payment,Entertainment
+Adventure activity booking,Entertainment
+Electricity Bill,Bills
+Electricity board payment,Bills
+Power bill payment,Bills
+Monthly electricity bill,Bills
+BESCOM electricity bill,Bills
+MSEB power bill,Bills
+Mobile Recharge,Bills
+Prepaid mobile recharge,Bills
+Postpaid mobile bill,Bills
+Airtel mobile bill,Bills
+Airtel recharge,Bills
+Jio mobile recharge,Bills
+Jio postpaid bill,Bills
+Vi mobile recharge,Bills
+BSNL mobile bill,Bills
+Internet Bill,Bills
+Internet bill payment,Bills
+Broadband internet payment,Bills
+Wifi bill payment,Bills
+Airtel broadband bill,Bills
+Jio fiber bill,Bills
+ACT fibernet bill,Bills
+Hathway broadband bill,Bills
+Water bill payment,Bills
+Municipal water bill,Bills
+Gas bill payment,Bills
+PNG gas bill,Bills
+LPG cylinder booking,Bills
+Indane gas booking,Bills
+DTH recharge,Bills
+Tata Play recharge,Bills
+Dish TV recharge,Bills
+Airtel DTH recharge,Bills
+Credit card bill payment,Bills
+Loan EMI payment,Bills
+Insurance premium,Bills
+Health insurance premium,Bills
+Life insurance premium,Bills
+Rent payment,Bills
+House rent transfer,Bills
+Maintenance bill,Bills
+Society maintenance payment,Bills
+Phone bill payment,Bills
+Landline bill payment,Bills
+Utility bill payment,Bills
+Recharge wallet payment,Bills
+Monthly bill payment,Bills
+School fee payment,Bills
+Tuition fee payment,Bills
+Property tax payment,Bills
+Municipal tax payment,Bills
+Cable TV bill,Bills
+Broadband renewal,Bills
+Mobile data pack,Bills
+Electricity recharge,Bills
+Water utility payment,Bills
+Gas cylinder payment,Bills
+Billdesk utility payment,Bills
+UPI bill payment,Bills
+Standing instruction bill,Bills
+Auto debit insurance,Bills
+Recurring utility bill,Bills
+Home internet payment,Bills
+Cafe brunch invoice,Food
+Cafe brunch payment,Food
+Cafe breakfast bill,Food
+Restaurant brunch bill,Food
+Bakery cake purchase,Food
+Cake bakery order,Food
+Cake shop bill,Food
+Sweet shop bill,Food
+Sweet shop food purchase,Food
+Mithai shop purchase,Food
+Food shop purchase,Food
+Restaurant purchase,Food
+Cafe food purchase,Food
+Coffee cafe bill,Food
+Snack shop purchase,Food
+Dessert shop purchase,Food
+Lunch bill restaurant,Food
+Dinner bill restaurant,Food
+Biryani purchase,Food
+Pizza purchase,Food
+Food counter bill,Food
+Restaurant payment,Food
+Cafeteria payment,Food
+Cafe card transaction,Food
+Tiffin payment,Food
+Car rental payment,Travel
+Car rental booking,Travel
+Vehicle rental payment,Travel
+Outstation taxi payment,Travel
+Outstation cab payment,Travel
+Toll plaza payment,Travel
+Toll gate payment,Travel
+FASTag payment,Travel
+Highway toll payment,Travel
+Petrol pump payment,Travel
+Fuel pump payment,Travel
+Petrol station payment,Travel
+Fuel station payment,Travel
+Airport transfer payment,Travel
+Airport cab payment,Travel
+Taxi payment,Travel
+Cab payment,Travel
+Auto fare payment,Travel
+Metro ticket payment,Travel
+Metro card topup,Travel
+Travel card topup,Travel
+Parking payment,Travel
+Flight booking payment,Travel
+Train booking payment,Travel
+Bus booking payment,Travel
+Karaoke night payment,Entertainment
+Karaoke room booking,Entertainment
+Karaoke entertainment payment,Entertainment
+Arcade gaming payment,Entertainment
+Arcade game tokens,Entertainment
+Gaming zone payment,Entertainment
+Mobile game purchase,Entertainment
+Mobile gaming purchase,Entertainment
+In app game purchase,Entertainment
+Online game payment,Entertainment
+Game credits purchase,Entertainment
+Concert payment,Entertainment
+Concert booking payment,Entertainment
+Movie booking payment,Entertainment
+Cinema payment,Entertainment
+PVR payment,Entertainment
+Entertainment payment,Entertainment
+Event payment,Entertainment
+Show booking payment,Entertainment
+Comedy night payment,Entertainment
+OTT payment,Entertainment
+Streaming payment,Entertainment
+Music subscription payment,Entertainment
+Sports event payment,Entertainment
+Theatre payment,Entertainment
+FirstCry baby products,Shopping
+FirstCry product purchase,Shopping
+Baby products purchase,Shopping
+Kids store purchase,Shopping
+Supermarket bill,Shopping
+Supermarket purchase,Shopping
+Grocery supermarket bill,Shopping
+Department store bill,Shopping
+Retail outlet bill,Shopping
+Shopping store bill,Shopping
+Fashion purchase,Shopping
+Clothes purchase,Shopping
+Electronics purchase,Shopping
+Accessories purchase,Shopping
+Beauty products purchase,Shopping
+Pharmacy bill,Shopping
+Medical store purchase,Shopping
+Home goods purchase,Shopping
+Kitchen store purchase,Shopping
+Stationery purchase,Shopping
+Sports goods purchase,Shopping
+Gift purchase,Shopping
+Mall purchase,Shopping
+Ecommerce order payment,Shopping
+Retail purchase payment,Shopping
+Indane gas booking,Bills
+Gas cylinder booking,Bills
+LPG gas booking,Bills
+Cylinder refill booking,Bills
+Gas refill payment,Bills
+Utility gas booking,Bills
+Electricity payment,Bills
+Power utility payment,Bills
+Broadband bill payment,Bills
+Internet recharge payment,Bills
+Mobile bill payment,Bills
+Phone recharge payment,Bills
+DTH bill payment,Bills
+Cable recharge payment,Bills
+Insurance payment,Bills
+EMI payment,Bills
+Rent bill payment,Bills
+Society bill payment,Bills
+Maintenance payment,Bills
+Water utility bill,Bills
+Tax bill payment,Bills
+Bill payment transaction,Bills
+Utility payment transaction,Bills
+Recurring bill payment,Bills
+Household bill payment,Bills
+Online retail payment shopping,Shopping
+Online retail purchase payment,Shopping
+Retail ecommerce payment,Shopping
+Internet retail order,Shopping
+Shopping payment online,Shopping
+Pizza purchase food,Food
+Pizza food order,Food
+Pizza restaurant purchase,Food
+Foodpanda delivery order,Food
+Foodpanda food delivery,Food
+Foodpanda restaurant order,Food
+Broadband renewal bill,Bills
+Broadband renewal payment,Bills
+Internet broadband renewal,Bills
+Wifi renewal bill,Bills
+Auto debit insurance premium,Bills
+Insurance auto debit,Bills
+Auto debit policy premium,Bills
+Recurring insurance premium,Bills
+Zoomcar car rental,Travel
+Zoomcar travel booking,Travel
+Zoomcar vehicle booking,Travel
+Self drive car booking,Travel
+Car hire booking,Travel
+Diesel fuel purchase travel,Travel
+Diesel fuel refill,Travel
+Diesel pump payment,Travel
+Fuel purchase for car,Travel
+Railway platform ticket travel,Travel
+Railway platform pass,Travel
+Railway reservation travel,Travel
+Railway ticket reservation,Travel
+Train reservation payment,Travel
+Mobile gaming entertainment purchase,Entertainment
+Mobile game entertainment,Entertainment
+Game purchase entertainment,Entertainment
+Amazon Prime video renewal,Entertainment
+Prime entertainment renewal,Entertainment
+Prime Video renewal,Entertainment
+OTT payment entertainment,Entertainment
+OTT platform payment,Entertainment
+Streaming OTT payment,Entertainment
+Uber,Travel
+Uber Trip,Travel
+Uber Ride,Travel
+Ola,Travel
+Ola Ride,Travel
+Ola Cab,Travel
+Petrol,Travel
+Petrol Pump,Travel
+Fuel,Travel
+Fuel Station,Travel
+Gas Station,Travel
+IRCTC,Travel
+IRCTC Ticket,Travel
+Cafe,Food
+Cafe Coffee,Food
+Coffee Cafe,Food
+Restaurant Dinner,Food
+Swiggy Order,Food
+Zomato Delivery,Food
+Dominos Pizza,Food
+Starbucks Coffee,Food
+Mall,Shopping
+Mall Purchase,Shopping
+Clothing Store,Shopping
+Zara Store,Shopping
+Amazon Purchase,Shopping
+Flipkart Order,Shopping
+Cinema Booking,Entertainment
+Netflix Subscription,Entertainment
+Movie Tickets,Entertainment
+Spotify Premium,Entertainment
+Electricity Bill,Bills
+Mobile Recharge,Bills
+Internet Bill,Bills
